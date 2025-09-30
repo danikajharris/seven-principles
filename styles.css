@@ -1,0 +1,60 @@
+body {
+    background-color: rgb(235, 145, 196);
+max-width: 550px;
+margin-left: auto;
+margin-right: auto;
+font-family: "Zalando Sans Expanded", sans-serif;
+}
+
+
+h1 {
+    font-size: 67px;
+    font-weight: 400;
+}
+
+.intro {
+    color: rgb(255, 255, 255);
+}
+.title {
+    color: rgb(21, 255, 0);
+}
+
+
+.fancy {
+    font-style: italic;
+    font-weight: 100;
+    font-family: cursive;
+    color: aliceblue;
+}
+
+
+p {
+    font-size: 16px;
+}
+
+.first {
+    font-size: 20px;
+    font-weight: 500;
+    font-style: italic;
+}
+
+h2 {
+    border: 2px solid;
+    padding: 10px;
+    text-align: center;
+}
+
+a {
+    border: 2px solid;
+    padding-left: 16px;
+    padding-right: 16px;
+    border-radius: 50%;
+    color: rgb(12, 255, 12);
+    transition: all 500ms;
+    text-decoration: none;
+}
+
+a:hover {
+    color: #e6c8e6;
+    background-color: black;
+}
